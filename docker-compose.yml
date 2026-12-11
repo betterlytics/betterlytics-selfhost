@@ -38,6 +38,7 @@ services:
       - MAXMIND_LICENSE_KEY
       - GEOLOCATION_MODE
       - PUBLIC_ENABLE_FAVICON_FETCHING # optional; false stops server-side icon fetches from DuckDuckGo
+      - UPDATE_CHECK_ENABLED # optional; false stops the daily check for a newer release on GitHub
       - BACKGROUND_JOBS_ENABLED
       - LOG_LEVEL
       - PUSHOVER_APP_TOKEN
